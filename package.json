@@ -1,6 +1,7 @@
 {
   "name": "estatein",
   "version": "1.0.0",
+  "private": true,
   "description": "Real Estate Business Website",
   "homepage": "https://github.com/RomanStashuk/estatein#readme",
   "bugs": {
@@ -12,9 +13,13 @@
   },
   "license": "ISC",
   "author": "RomanStashuk",
-  "type": "commonjs",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "sass": "^1.97.3",
+    "vite": "^7.3.1"
   }
 }
